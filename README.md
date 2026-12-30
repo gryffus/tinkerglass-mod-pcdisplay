@@ -1,6 +1,6 @@
 # PC Display (`pcdisplay`)
 
-Use the DJI Goggles 3 as a PC monitor over the USB cable, with head tracking
+Use the DJI Goggles 3 or Goggles N3 as a PC monitor over the USB cable, with head tracking
 sent back to the PC. No drone and no Wi-Fi needed.
 
 ```
@@ -27,8 +27,8 @@ PC side: the program `pcdisplay` (desktop capture, encoding, opentrack output; s
 tinkerglass desktop app starts it and shows its controls; in a terminal it is `tg run pcdisplay [options]`. Both download it
 from this mod's release on first use. In a browser the panel can stream a screen by itself.
 
-Status: tested on firmware 01.00.1600 (menu launch, Back exit, hardware decode,
-head tracking).
+Status: tested on the Goggles 3 with firmware 01.00.1600 and on the Goggles N3 with 01.00.1500 (menu
+launch, Back exit, hardware decode, head tracking).
 
 ## Usage
 

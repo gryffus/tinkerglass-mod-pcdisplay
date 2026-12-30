@@ -197,5 +197,7 @@
   .room > :global(.eyepiece) { min-width: 0; padding: 0 16px 16px; border-radius: 12px; background: #0c1012; }
   .tight { gap: 8px; }
   label { display: inline-flex; gap: 6px; align-items: center; }
+  /* PoseView sizes the bitmap from the shown size: without a fixed one it grows at every redraw above 100 % scaling */
+  canvas { width: 160px; height: 120px; }
   .hidden { display: none; }
 </style>
