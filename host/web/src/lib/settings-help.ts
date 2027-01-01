@@ -24,7 +24,7 @@ export const settingsHelp: Record<string, string> = {
   kms_simulate: "Use test surfaces with KMS timing instead of capturing display content.",
   fps: "Target frame rate; capture may be limited by the source refresh rate.",
   codec: "Choose H.264 or H.265 video encoding.",
-  stereo: "Encode a side-by-side stereo 3D stream.",
+  stereo: "Use a side-by-side source. Stereo starts a new bridge and clears picture-in-picture and transparency. Enabling either switches back to mono. Restart a running stream to apply.",
   pane: "Enable picture in picture, then set the pane size and position on the goggles.",
   gui_opacity: "Show the goggles' own UI over the picture at this opacity; 0 hides it. While it shows, the UI gets the buttons (OK still recenters head tracking while no menu is open).",
   pane_opacity: "Adjust GFX1 pane opacity at runtime.",
