@@ -91,7 +91,7 @@ test("GUI and pane opacity apply independently without a restart", async ({ page
   const opacity = page.getByRole("slider", { name: /Goggles UI opacity/ });
   const paneOpacity = page.getByRole("slider", { name: "GFX1 pane opacity (%)" });
   await expect(transparency.getByText(/Show the goggles' own UI/)).toBeVisible();
-  await expect(transparency.getByText("Adjust GFX1 pane opacity at runtime.")).toBeVisible();
+  await expect(transparency.getByText("Adjust pane opacity live in mono. Lowering it in stereo selects mono and takes effect after a stream restart.")).toBeVisible();
   await expect(transparency.getByRole("slider", { name: /Goggles UI opacity/ })).toBeVisible();
   await expect(transparency.getByRole("slider", { name: "GFX1 pane opacity (%)" })).toBeVisible();
   await expect(pip.getByRole("slider", { name: "GFX1 pane opacity (%)" })).toHaveCount(0);
@@ -111,7 +111,7 @@ test("GUI and pane opacity apply independently without a restart", async ({ page
   await expect(paneOpacity).toHaveValue("0");
   await page.getByRole("button", { name: "Settings", exact: true }).click();
   await expect(page.getByText(/Show the goggles' own UI/)).toBeVisible();
-  await expect(page.getByText("Adjust GFX1 pane opacity at runtime.")).toBeVisible();
+  await expect(page.getByText("Adjust pane opacity live in mono. Lowering it in stereo selects mono and takes effect after a stream restart.")).toBeVisible();
   await expect(opacity).toHaveValue("50");
   await expect(paneOpacity).toHaveValue("0");
 });

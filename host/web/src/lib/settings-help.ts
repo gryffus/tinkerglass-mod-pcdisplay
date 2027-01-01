@@ -27,7 +27,7 @@ export const settingsHelp: Record<string, string> = {
   stereo: "Use a side-by-side source. Stereo starts a new bridge and clears picture-in-picture and transparency. Enabling either switches back to mono. Restart a running stream to apply.",
   pane: "Enable picture in picture, then set the pane size and position on the goggles.",
   gui_opacity: "Show the goggles' own UI over the picture at this opacity; 0 hides it. While it shows, the UI gets the buttons (OK still recenters head tracking while no menu is open).",
-  pane_opacity: "Adjust GFX1 pane opacity at runtime.",
+  pane_opacity: "Adjust pane opacity live in mono. Lowering it in stereo selects mono and takes effect after a stream restart.",
   alpha: "Enable transparency using source alpha or Key Color.",
   alpha_source: "Choose whether transparency comes from the source alpha channel or Key Color.",
   color_key: "Make the selected RGB color transparent.",
